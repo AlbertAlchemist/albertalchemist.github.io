@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wang Shaoyang</title>
+<meta name="description" content="Wang Shaoyang — NLP researcher & AI agent engineer. NAIST NLP Lab · NICT Research Intern.">
+<meta property="og:title" content="Wang Shaoyang">
+<meta property="og:description" content="NLP researcher & AI agent engineer. Test-time training, multi-agent systems, localization.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="only light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Ccircle cx='46' cy='18' r='5' fill='%23fc3d21'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Inter+Tight:wght@500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- ======================= BAR ======================= -->
+<header class="bar">
+  <div class="bar-in">
+    <a class="bar-name" href="#top">Wang Shaoyang</a>
+    <nav class="bar-nav">
+      <a href="#research" data-i18n="nav.research"></a>
+      <a href="#systems" data-i18n="nav.systems"></a>
+      <a href="#trajectory" data-i18n="nav.trajectory"></a>
+      <a href="#capabilities" data-i18n="nav.capabilities"></a>
+      <a href="#contact" data-i18n="nav.contact"></a>
+    </nav>
+    <div class="bar-tools">
+      <div class="lang" role="group" aria-label="Language">
+        <button data-lang="ja">日本語</button><button data-lang="en">English</button><button data-lang="zh">中文</button>
+      </div>
+      <button class="grid-btn" id="gridBtn" title="Show grid (G)" aria-pressed="false"><span></span><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="grid-overlay" aria-hidden="true"><div class="wrap"><i></i><i></i><i></i><i></i></div></div>
+
+<main id="top">
+
+<!-- ======================= HERO (embodied AI) ======================= -->
+<section class="hero" id="hero">
+  <canvas id="robot" aria-hidden="true"></canvas>
+  <div class="hero-fade" aria-hidden="true"></div>
+  <div class="wrap hero-copy">
+    <div class="hero-kicker"><i></i>SELA-TTT · <span class="iclr-label">ICLR 2027</span></div>
+    <h1 class="hero-h" data-i18n="hero.h"></h1>
+    <p class="hero-sub" data-i18n="hero.sub"></p>
+    <div class="hero-stats">
+      <div><b>63.33<em>%</em></b><span data-i18n="hero.s1"></span></div>
+      <div><b><em>+</em>34.67<em>pt</em></b><span data-i18n="hero.s2"></span></div>
+    </div>
+    <div class="hero-cta">
+      <a class="btn dark" href="#research"><span data-i18n="hero.cta"></span></a>
+      <a class="btn" href="https://github.com/AlbertAlchemist" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+
+  <aside class="signals" aria-label="Semantic signals (live)">
+    <div class="sig-head"><span>Semantic signals</span><span class="live"><i></i>LIVE</span></div>
+    <div class="sig-row"><span>Subtask</span><b id="sigTask">—</b></div>
+    <div class="sig-bar"><i id="sigTaskBar"></i></div>
+    <div class="sig-row"><span>Goal progress</span><b id="sigGoal">0%</b></div>
+    <div class="sig-bar"><i id="sigGoalBar"></i></div>
+    <div class="sig-row"><span>Skill optimality</span><b id="sigSkill">—</b></div>
+    <div class="sig-bar"><i id="sigSkillBar"></i></div>
+    <div class="sig-foot">Q · K · V ← σ(signals)</div>
+  </aside>
+
+  <div class="hero-scroll" aria-hidden="true"><i></i></div>
+</section>
+
+<!-- ======================= INTRO (letter) ======================= -->
+<section id="intro" class="page">
+  <div class="wrap">
+    <div class="page-head row reveal">
+      <div class="c1 label" data-i18n="intro.label"></div>
+      <div class="c234 letter">
+        <p class="letter-big" data-i18n="intro.big"></p>
+        <div class="cols2">
+          <p data-i18n="intro.p1"></p>
+          <p data-i18n="intro.p2"></p>
+        </div>
+        <div class="sign">
+          <span data-i18n="intro.sincerely"></span>
+          <b>Wang Shaoyang</b>
+          <span class="muted" data-i18n="intro.title"></span>
+        </div>
+      </div>
+    </div>
+    <div class="folio">i</div>
+  </div>
+</section>
+
+<!-- ======================= 1 RESEARCH ======================= -->
+<section id="research" class="opener">
+  <div class="wrap">
+    <div class="op-num reveal">1</div>
+    <h2 class="op-title reveal">Research</h2>
+    <p class="op-sub reveal" data-i18n="research.sub"></p>
+  </div>
+</section>
+
+<section class="page">
+  <div class="wrap">
+    <div class="page-head row reveal">
+      <div class="c1">
+        <div class="label">SELA-TTT</div>
+        <div class="label-sub iclr-label">ICLR 2027</div>
+      </div>
+      <p class="c2 body" data-i18n="sela.desc"></p>
+      <div class="c3 body">
+        <p class="small-h" data-i18n="sela.h.signals"></p>
+        <p data-i18n="sela.signals"></p>
+        <p class="small-h" data-i18n="sela.h.bench"></p>
+        <p>RoboMME, RMBench, Real-world ×3</p>
+      </div>
+    </div>
+    <div class="rule"></div>
+
+    <h3 class="paper-title reveal">Semantically Modulated Test-Time Training<br>for Vision-Language-Action Models</h3>
+
+    <div class="figures row">
+      <div class="fig-num reveal">
+        <div class="big-num"><span data-count="63.33" data-dec="2">0</span><em>%</em></div>
+        <p class="cap" data-i18n="cap.1"></p>
+      </div>
+      <div class="fig-num reveal">
+        <div class="big-num"><em>+</em><span data-count="34.67" data-dec="2">0</span><em>pt</em></div>
+        <p class="cap" data-i18n="cap.2"></p>
+      </div>
+      <div class="fig-num reveal">
+        <div class="big-num"><span data-count="68" data-dec="0">0</span><em>%</em></div>
+        <p class="cap" data-i18n="cap.3"></p>
+      </div>
+    </div>
+
+    <figure class="plate reveal">
+      <svg viewBox="0 0 960 360" class="draw" role="img" aria-label="SELA-TTT architecture">
+        <g class="lbl"><text x="40" y="38">Semantic signals</text><text x="560" y="38">TTT ≡ linear attention</text><text x="770" y="38">Fast weights</text></g>
+        <g class="box"><rect x="40" y="70" width="200" height="56"/><text x="58" y="94" class="t">Subtask</text><text x="58" y="113" class="s">advancement</text></g>
+        <g class="box"><rect x="40" y="152" width="200" height="56"/><text x="58" y="176" class="t">Goal</text><text x="58" y="195" class="s">overall progress</text></g>
+        <g class="box"><rect x="40" y="234" width="200" height="56"/><text x="58" y="258" class="t">Skill</text><text x="58" y="277" class="s">atomic optimality</text></g>
+        <path class="ln" pathLength="1" d="M240 98 C 300 98, 300 180, 360 180"/>
+        <path class="ln" pathLength="1" d="M240 180 L 360 180"/>
+        <path class="ln" pathLength="1" d="M240 262 C 300 262, 300 180, 360 180"/>
+        <circle class="accent-fill" cx="392" cy="180" r="32"/>
+        <text x="392" y="188" class="sym" text-anchor="middle">σ</text>
+        <text x="392" y="240" class="s" text-anchor="middle">modulate</text>
+        <path class="ln" pathLength="1" d="M424 180 C 480 180, 500 98, 560 98"/>
+        <path class="ln" pathLength="1" d="M424 180 L 560 180"/>
+        <path class="ln" pathLength="1" d="M424 180 C 480 180, 500 262, 560 262"/>
+        <g class="box"><rect x="560" y="74" width="48" height="48"/><text x="584" y="105" class="q" text-anchor="middle">Q</text></g>
+        <g class="box"><rect x="560" y="156" width="48" height="48"/><text x="584" y="187" class="q" text-anchor="middle">K</text></g>
+        <g class="box"><rect x="560" y="238" width="48" height="48"/><text x="584" y="269" class="q" text-anchor="middle">V</text></g>
+        <path class="ln" pathLength="1" d="M608 98 L 760 140"/>
+        <path class="ln" pathLength="1" d="M608 180 L 760 180"/>
+        <path class="ln" pathLength="1" d="M608 262 L 760 220"/>
+        <rect x="770" y="70" width="150" height="220" class="frame"/>
+        <g class="fw"></g>
+        <!-- dimension callout -->
+        <g class="dim"><path d="M940 70 V 290 M934 70 h12 M934 290 h12"/><text x="952" y="184" transform="rotate(90 952 184)" text-anchor="middle">write ↔ read</text></g>
+      </svg>
+      <figcaption><span class="fig-no">Fig. 1.1</span><span data-i18n="sela.fig"></span></figcaption>
+    </figure>
+    <div class="folio">1.1</div>
+  </div>
+</section>
+
+<section class="page">
+  <div class="wrap">
+    <div class="page-head row reveal">
+      <div class="c1 label" data-i18n="ongoing.label"></div>
+      <p class="c23 body" data-i18n="research.desc"></p>
+    </div>
+    <div class="rule"></div>
+    <div class="pair row">
+      <article class="item reveal">
+        <div class="vis" data-vis="evo"></div>
+        <div class="item-meta"><span>NICT</span><span>2026.07 —</span></div>
+        <h3 class="item-title" data-i18n="nict.title"></h3>
+        <p class="body" data-i18n="nict.desc"></p>
+      </article>
+      <article class="item reveal">
+        <div class="vis" data-vis="panels"></div>
+        <div class="item-meta"><span>NAIST</span><span>2026</span></div>
+        <h3 class="item-title" data-i18n="naist.title"></h3>
+        <p class="body" data-i18n="naist.desc"></p>
+      </article>
+    </div>
+    <div class="folio">1.2</div>
+  </div>
+</section>
+
+<!-- ======================= 2 SYSTEMS ======================= -->
+<section id="systems" class="opener">
+  <div class="wrap">
+    <div class="op-num reveal">2</div>
+    <h2 class="op-title reveal">Systems</h2>
+    <p class="op-sub reveal" data-i18n="systems.sub"></p>
+  </div>
+</section>
+
+<section class="page">
+  <div class="wrap">
+    <div class="page-head row reveal">
+      <div class="c1">
+        <div class="label">Super Agent OS</div>
+        <div class="label-sub"><span data-i18n="tag.personal"></span> · 2026 —</div>
+      </div>
+      <p class="c2 body" data-i18n="sao.desc"></p>
+      <div class="c3 body">
+        <p class="small-h" data-i18n="h.tech"></p>
+        <p>Python, FastAPI, SQLite (WAL), Alembic, ThreadPoolExecutor, HMAC-SHA256, MCP, CLI Sandbox</p>
+        <p><a class="arrow-link" href="https://github.com/AlbertAlchemist/super-agent-os" target="_blank" rel="noopener"><span data-i18n="h.source"></span> →</a></p>
+      </div>
+    </div>
+    <div class="rule"></div>
+
+    <div class="vis vis-wide reveal" data-vis="os"></div>
+
+    <div class="kpis row">
+      <div class="kpi reveal"><b>7×24</b><span data-i18n="sao.k1"></span></div>
+      <div class="kpi reveal"><b data-count="16" data-dec="0">0</b><span data-i18n="sao.k2"></span></div>
+      <div class="kpi reveal"><b data-count="54" data-dec="0">0</b><span data-i18n="sao.k3"></span></div>
+    </div>
+    <div class="folio">2.1</div>
+  </div>
+</section>
+
+<section class="page">
+  <div class="wrap">
+    <div class="pair row">
+      <article class="item reveal">
+        <div class="item-meta"><span data-i18n="tag.personal"></span><span>2026.05 —</span></div>
+        <h3 class="item-title big">Localization Dots</h3>
+        <p class="body" data-i18n="dots.desc"></p>
+        <div class="vis" data-vis="dots"></div>
+        <dl class="specs">
+          <div><dt>4</dt><dd data-i18n="dots.k1"></dd></div>
+          <div><dt>Δ</dt><dd data-i18n="dots.k2"></dd></div>
+          <div><dt>34</dt><dd data-i18n="dots.k3"></dd></div>
+        </dl>
+      </article>
+
+      <article class="item reveal">
+        <div class="item-meta"><span data-i18n="tag.team"></span><span>2026.04 — 07</span></div>
+        <h3 class="item-title big">CCPA2026</h3>
+        <p class="body" data-i18n="ccpa.desc"></p>
+        <div class="vis" data-vis="poem"></div>
+        <dl class="specs">
+          <div><dt>4</dt><dd data-i18n="ccpa.k1"></dd></div>
+          <div><dt>×5</dt><dd data-i18n="ccpa.k2"></dd></div>
+          <div><dt>9B</dt><dd data-i18n="ccpa.k3"></dd></div>
+        </dl>
+        <p><a class="arrow-link" href="https://github.com/AlbertAlchemist/ccpa2026-poetry-eval" target="_blank" rel="noopener"><span data-i18n="h.source"></span> →</a></p>
+      </article>
+    </div>
+    <div class="folio">2.2</div>
+  </div>
+</section>
+
+<!-- ======================= 3 TRAJECTORY ======================= -->
+<section id="trajectory" class="opener">
+  <div class="wrap">
+    <div class="op-num reveal">3</div>
+    <h2 class="op-title reveal">Trajectory</h2>
+    <p class="op-sub reveal" data-i18n="traj.sub"></p>
+  </div>
+</section>
+
+<section class="page">
+  <div class="wrap">
+    <div class="page-head row reveal">
+      <div class="c1 label" data-i18n="traj.label"></div>
+      <p class="c23 body" data-i18n="traj.desc"></p>
+    </div>
+    <div class="rule"></div>
+    <ol class="chron">
+      <li class="reveal"><span class="d">2021.09</span><div><h4 data-i18n="t1.title"></h4><p data-i18n="t1.desc"></p></div></li>
+      <li class="reveal"><span class="d">2026.04</span><div><h4 data-i18n="t2.title"></h4><p data-i18n="t2.desc"></p></div></li>
+      <li class="reveal"><span class="d">2026.07</span><div><h4 data-i18n="t3.title"></h4><p data-i18n="t3.desc"></p></div></li>
+      <li class="reveal key"><span class="d">2026</span><div><h4 data-i18n="t4.title"></h4><p data-i18n="t4.desc"></p></div></li>
+      <li class="reveal key"><span class="d iclr-label">ICLR 2027</span><div><h4>SELA-TTT</h4><p data-i18n="t5.desc"></p></div></li>
+      <li class="reveal future"><span class="d">2028.03</span><div><h4 data-i18n="t6.title"></h4><p data-i18n="t6.desc"></p></div></li>
+    </ol>
+    <div class="folio">3.1</div>
+  </div>
+</section>
+
+<!-- ======================= 4 CAPABILITIES ======================= -->
+<section id="capabilities" class="opener">
+  <div class="wrap">
+    <div class="op-num reveal">4</div>
+    <h2 class="op-title reveal">Capabilities</h2>
+    <p class="op-sub reveal" data-i18n="cap.sub"></p>
+  </div>
+</section>
+
+<section class="page">
+  <div class="wrap">
+    <div class="page-head row reveal">
+      <div class="c1 label" data-i18n="lang.label"></div>
+      <p class="c23 body" data-i18n="lang.desc"></p>
+    </div>
+    <div class="rule"></div>
+    <ul class="specimen">
+      <li class="reveal"><span class="sp" lang="zh">中文</span><span class="sp-meta"><b data-i18n="lang.zh"></b><span data-i18n="lv.native"></span></span></li>
+      <li class="reveal"><span class="sp" lang="ja">日本語</span><span class="sp-meta"><b data-i18n="lang.ja"></b><span>JLPT N1</span></span></li>
+      <li class="reveal"><span class="sp">English</span><span class="sp-meta"><b data-i18n="lang.en"></b><span>TOEIC 840</span></span></li>
+      <li class="reveal"><span class="sp">Русский</span><span class="sp-meta"><b data-i18n="lang.ru"></b><span data-i18n="lv.ba"></span></span></li>
+      <li class="reveal"><span class="sp">Français</span><span class="sp-meta"><b data-i18n="lang.fr"></b><span data-i18n="lv.basic"></span></span></li>
+    </ul>
+    <div class="folio">4.1</div>
+  </div>
+</section>
+
+<section class="page">
+  <div class="wrap">
+    <div class="row two-lists reveal">
+      <div class="c1 label" data-i18n="dom.label"></div>
+      <ul class="c2 list">
+        <li>Natural Language Processing</li><li>AI Agents</li><li>Test-Time Training</li><li>Multi-Agent Collaboration</li><li>Localization</li><li>Vision-Language-Action</li><li>Evaluation Metrics</li><li>Harness Engineering</li>
+      </ul>
+      <div class="c3">
+        <div class="label" data-i18n="stack.label"></div>
+        <ul class="list">
+          <li>Python</li><li>PyTorch</li><li>LangChain</li><li>FastAPI · Pydantic</li><li>SQLite · Alembic</li><li>MCP · RAG</li><li>pytest · JSON Schema</li><li>Git</li>
+        </ul>
+      </div>
+    </div>
+    <div class="folio">4.2</div>
+  </div>
+</section>
+
+<!-- ======================= 5 CONTACT ======================= -->
+<section id="contact" class="page contact">
+  <div class="wrap">
+    <div class="op-num reveal">5</div>
+    <h2 class="contact-title reveal" data-i18n="contact.title"></h2>
+    <p class="op-sub reveal" data-i18n="contact.desc"></p>
+    <div class="actions reveal">
+      <a class="btn dark" id="mail" href="#"><span data-i18n="contact.mail"></span></a>
+      <a class="btn" href="https://github.com/AlbertAlchemist" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+    <div class="envelope reveal" aria-hidden="true">
+      <div class="env-from">Wang Shaoyang<br><span>Nara Institute of Science and Technology</span><br><span>Ikoma, Nara, Japan</span></div>
+      <div class="env-stamp"><i></i></div>
+      <div class="env-to"><span data-i18n="contact.to"></span></div>
+    </div>
+    <div class="folio">5.1</div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap row">
+    <div class="c1">Wang Shaoyang</div>
+    <div class="c23 muted" data-i18n="foot.c"></div>
+    <div class="c4 right muted">© 2026</div>
+  </div>
+</footer>
+
+<script src="assets/i18n.js"></script>
+<script src="assets/main.js"></script>
+<script src="assets/visuals.js"></script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+<script type="module" src="assets/robot.js"></script>
+</body>
+</html>
