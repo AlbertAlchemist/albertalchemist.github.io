@@ -152,7 +152,10 @@ html[lang="ja"] .hero-h,html[lang="zh"] .hero-h{letter-spacing:-.02em;line-heigh
 .op-sub{font-size:clamp(19px,1.9vw,26px);color:var(--ink2);letter-spacing:-.015em;line-height:1.4;max-width:30em}
 
 /* research */
-.paper-title{font-size:clamp(24px,2.6vw,36px);font-weight:500;letter-spacing:-.025em;line-height:1.22;margin:56px 0 0;max-width:24em}
+.venue{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2em .55em;margin:56px 0 0;font-family:var(--display);font-weight:700;font-size:clamp(44px,6vw,92px);line-height:1;letter-spacing:-.05em}
+.venue-conf{display:inline-flex;align-items:baseline;gap:.22em;color:var(--red)}
+.venue-conf i{align-self:center;width:.16em;height:.16em;border-radius:50%;background:var(--red);box-shadow:0 0 0 .07em rgba(252,61,33,.16)}
+.paper-title{font-size:clamp(24px,2.6vw,36px);font-weight:500;letter-spacing:-.025em;line-height:1.22;margin:28px 0 0;max-width:24em;color:var(--ink2)}
 .figures{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:64px}
 .fig-num{border-top:1px solid var(--line);padding-top:20px}
 .big-num{font-family:var(--display);font-size:clamp(56px,6.6vw,104px);font-weight:600;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
